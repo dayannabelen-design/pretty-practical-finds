@@ -29,6 +29,8 @@ A scoop measures volume. The weight of that portion depends on the dough and how
 
 If you're filling twelve gift bags with two cookies each, portion the batch consistently before baking. Weigh a few scoops to see whether your filling method is close to the recipe's target. You can then adjust your portions while they're still dough.
 
+For a published example, King Arthur's [Gingerbread Crinkle Cookies](https://www.kingarthurbaking.com/recipes/gingerbread-crinkle-cookies-recipe) specify about 40 g per portion using a level 2-tablespoon scoop. Its [Gingerbread Latte Cookies](https://www.kingarthurbaking.com/recipes/gingerbread-latte-cookies-recipe) use about 35 g with the same stated scoop volume. These are recipe instructions, and they show why a scoop-to-gram conversion needs to match the dough.
+
 ### When a squeeze-release scoop is useful
 
 For repeated trays of drop cookies, a release mechanism saves you from scraping each portion out with a second spoon. OXO's medium Good Grips scoop is a #40 portioner with a squeeze-release handle, and the manufacturer lists it as dishwasher-safe. Those are features to compare with the recipe and your cleanup routine. We haven't tested its durability. [OXO product specifications](https://www.oxo.com/medium-cookie-scoop-661.html)
